@@ -1,11 +1,11 @@
-After you have the necessary pre-requisites, edit the following parameterss
+After you have the necessary pre-requisites, edit the following parameters:
 
 - Open **src/Makevars** and change **AF_PATH** to the right location
 - Change **AFCL** to 1 if you are using OpenCL
 
 ### Linux
 
-If you built arrayfire with CUDA support, you may want to run the following command before installing arrayfire package:
+If you built ArrayFire with CUDA support, you may want to run the following command before installing ArrayFire package:
 
 ```
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/cuda/nvvm/lib64
@@ -18,7 +18,7 @@ You can also put this in your `~/.bashrc` so you will not need to run the comman
 
 - To install the packages for the local user do the following
   - Create `R_libs` in your home directory: `mkdir ~/R_libs`
-  - add `export R_LIBS=~/R_libs` to your **.bashrc**
+  - Add `export R_LIBS=~/R_libs` to your **.bashrc**
   - You may need to do **source ~/.bashrc** if you are in the same session
   - Run `R CMD INSTALL arrayfire-r` from the directory containing arrayfire-r
 
